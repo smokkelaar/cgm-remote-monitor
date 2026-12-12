@@ -1,6 +1,8 @@
 Nightscout Web Monitor (a.k.a. cgm-remote-monitor)
 ======================================
 
+> **Questions about this repository?** Join [Server of Smokkelaar](https://discord.gg/XTkCwmTa97) and use `#diabetes-tech`. Dutch and English are welcome.
+
 ![nightscout horizontal](https://cloud.githubusercontent.com/assets/751143/8425633/93c94dc0-1ebc-11e5-99e7-71a8f464caac.png)
 
 [![Build Status][build-img]][build-url]
